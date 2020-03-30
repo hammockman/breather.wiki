@@ -15,7 +15,27 @@ $ sudo apt-get install -y mosquitto mosquitto-clients
 $ sudo systemctl enable mosquitto.service
 ```
 
+To enable websocket comms edit `/etc/mosquitto/mosquitto.conf`:
+```
+listener 9001
+protocol websocket
+
+listener 1833
+protocol mqtt
+```
+
 Install [paho-mqtt](https://pypi.org/project/paho-mqtt/):
 ```
 $ sudo pip install paho-mqtt
 ```
+
+Install nginx and configure site:
+```
+$ sudo apt-get install nginx
+$ sudo systemctl enable nginx
+$ cd /etc/nginx/sites-available
+$ cp default breather
+$ cd ../sites-enabled
+$ ln -s ../sites-available/breather .
+```
+with `/etc/nginx/sites-available/breather`:
