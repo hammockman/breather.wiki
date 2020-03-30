@@ -51,3 +51,12 @@ Set bus speed using ```sudo nano /boot/config.txt``` - need to modify ```dtparam
 ## Barometric pressure sensor (XC-3702)
 
 
+## 4 ch 12v relay board
+
+Relay | GPIO | Component
+--|--|--
+1 | 17 | Inspiration valve
+2 | 18 | O2 valve
+3 | 21 | Exhalation valve
+4 | 22 | O2 sensor heater
+
