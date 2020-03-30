@@ -6,6 +6,16 @@ sudo apt upgrade
 
 Restart...
 
+# GPIO status
+
+```
+gpio readall
+```
+
+And to get a picture of all pins:
+
+```pinout```
+
 # Enable i2c
 
 ```
