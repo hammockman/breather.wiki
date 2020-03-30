@@ -44,6 +44,22 @@ Address | Device
 
 Set bus speed using ```sudo nano /boot/config.txt``` - need to modify ```dtparam=i2c_baudrate=400000``` and ```core_freq=250```
 
+### Add second i2c bus
+
+Edit /boot/config.txt, adding line:
+
+```
+dtoverlay=i2c-gpio,bus=4,i2c_gpio_delay_us=1,i2c_gpio_sda=24,i2c_gpio_scl=25
+```
+
+And then 
+
+```
+i2cdetect -y 4
+```
+
+should show the bus.
+
 ## GPIO shield (XC9050)
 
 
