@@ -39,3 +39,13 @@ $ cd ../sites-enabled
 $ ln -s ../sites-available/breather .
 ```
 with `/etc/nginx/sites-available/breather`:
+
+
+
+
+When mosquitto gets weird:
+```
+pi@manawa-ora-1:~ $ sudo systemctl stop mosquitto.service
+pi@manawa-ora-1:~ $ sudo rm /var/lib/mosquitto/mosquitto.db
+pi@manawa-ora-1:~ $ sudo systemctl start mosquitto.service
+```
