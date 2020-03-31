@@ -49,3 +49,8 @@ pi@manawa-ora-1:~ $ sudo systemctl stop mosquitto.service
 pi@manawa-ora-1:~ $ sudo rm /var/lib/mosquitto/mosquitto.db
 pi@manawa-ora-1:~ $ sudo systemctl start mosquitto.service
 ```
+
+Watch what mosquitto broker is up to by: 
+```
+pi@manawa-ora-1:~ $ sudo tail -f -n 20 /var/log/mosquitto/mosquitto.log
+```
