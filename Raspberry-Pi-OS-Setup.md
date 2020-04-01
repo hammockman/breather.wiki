@@ -1,10 +1,21 @@
 Raspberry Pi 3B+
 
+Covers:
+* Network setup
+* MQTT broker installation
+* Web server installation
+
+
 Configure wifi access
 
 ```
 $ sudo r-config
 $ reboot
+```
+
+Edit `/etc/hosts` adding:
+```
+127.0.0.1 manawa-ora-1
 ```
 
 Install Mosquitto (MQTT Broker)
